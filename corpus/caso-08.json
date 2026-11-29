@@ -1,0 +1,24 @@
+{
+ "texto": "Hola, soy Anna. Tengo una floristería en Mataró, mi número es 0034 93 755 12 34. ¿Me podéis decir cuánto cuesta una web sencilla?",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Anna"
+  ],
+  "TELEFONO": [
+   "0034 93 755 12 34"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Mataró"
+  ]
+ }
+}

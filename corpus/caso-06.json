@@ -1,0 +1,26 @@
+{
+ "texto": "Hola, escribo por el tema de la web. Mi nombre es María del Carmen López de la Fuente, gerente de Clínica Dental Sonrisa, en Alcalá de Henares. Mi correo es mc.lopez@clinicasonrisa.es.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "María del Carmen López de la Fuente"
+  ],
+  "TELEFONO": [],
+  "CORREO": [
+   "mc.lopez@clinicasonrisa.es"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Clínica Dental Sonrisa"
+  ],
+  "otros": [
+   "Alcalá de Henares"
+  ]
+ }
+}

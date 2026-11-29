@@ -1,0 +1,23 @@
+{
+ "texto": "Quien lleva el tema es Dña. Inmaculada Concepción Gutiérrez-Solana. Su hijo, Íñigo, hará las fotos del local de Bilbao.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Inmaculada Concepción Gutiérrez-Solana",
+   "Íñigo"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Bilbao"
+  ]
+ }
+}

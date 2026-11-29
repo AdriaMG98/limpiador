@@ -1,0 +1,22 @@
+{
+ "texto": "Servidor caído: la IP 192.168.1.45 no responde y desde 85.52.123.7 recibimos peticiones raras. También 2001:0db8:85a3:0000:0000:8a2e:0370:7334 aparece en los logs.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [
+   "192.168.1.45",
+   "85.52.123.7",
+   "2001:0db8:85a3:0000:0000:8a2e:0370:7334"
+  ],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "texto": "El cliente (Oriol) ha pagado la señal de 450 euros el 3 de octubre. Falta enviarle el contrato; usa el email oriol.t@outlook.es.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Oriol"
+  ],
+  "TELEFONO": [],
+  "CORREO": [
+   "oriol.t@outlook.es"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "450 euros",
+   "3 de octubre"
+  ]
+ }
+}

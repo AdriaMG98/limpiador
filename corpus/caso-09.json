@@ -1,0 +1,26 @@
+{
+ "texto": "Me llamo Xavier Casals Vilà. Mi taller está en Carrer Major 14, Banyoles. Teléfono 972 57 33 21. Quiero aparecer en Google Maps.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Xavier Casals Vilà"
+  ],
+  "TELEFONO": [
+   "972 57 33 21"
+  ],
+  "CORREO": [],
+  "DIRECCION": [
+   "Carrer Major 14"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Banyoles"
+  ]
+ }
+}

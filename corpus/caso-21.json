@@ -1,0 +1,27 @@
+{
+ "texto": "Lead caliente: Andrés Iglesias, autoescuela en Terrassa. Quiere mantenimiento mensual de 90 € al mes. Dirección fiscal: Carrer de Sant Pere 8, 2n 1a. Llamar mañana al 937 33 44 55.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Andrés Iglesias"
+  ],
+  "TELEFONO": [
+   "937 33 44 55"
+  ],
+  "CORREO": [],
+  "DIRECCION": [
+   "Carrer de Sant Pere 8, 2n 1a"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Terrassa",
+   "90 €"
+  ]
+ }
+}

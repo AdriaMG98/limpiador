@@ -1,0 +1,25 @@
+{
+ "texto": "Necesitamos actualizar el sitio de la inmobiliaria. Trabajan allí Marcos y Celia; la oficina está en el centro de Girona y abren de 9 a 14 h. El proyecto cuesta unos 2.900 euros.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Marcos",
+   "Celia"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Girona",
+   "2.900 euros",
+   "inmobiliaria"
+  ]
+ }
+}

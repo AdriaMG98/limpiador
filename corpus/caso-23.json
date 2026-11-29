@@ -1,0 +1,28 @@
+{
+ "texto": "Cita con Fátima El Idrissi en su local, Kebab Fátima, calle Mayor 5, Badalona. Pidió que le enviemos el borrador a fatima.idrissi@hotmail.com.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Fátima El Idrissi"
+  ],
+  "TELEFONO": [],
+  "CORREO": [
+   "fatima.idrissi@hotmail.com"
+  ],
+  "DIRECCION": [
+   "calle Mayor 5"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Kebab Fátima"
+  ],
+  "otros": [
+   "Badalona"
+  ]
+ }
+}

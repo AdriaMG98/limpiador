@@ -1,0 +1,25 @@
+{
+ "texto": "la clienta esa, la nuria, quiere cambiar los colores. nuria dice que le gusta el azul. Tiene tienda en Girona.",
+ "conocidos": [
+  "Núria Camps"
+ ],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "nuria",
+   "nuria"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Girona"
+  ]
+ }
+}

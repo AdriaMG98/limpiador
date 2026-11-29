@@ -1,0 +1,23 @@
+{
+ "texto": "Dime tu móvil: 612345678, o el fijo 93 456 78 90. El de la oficina: 900 123 456. WhatsApp: +34612345678.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [
+   "612345678",
+   "93 456 78 90",
+   "900 123 456",
+   "+34612345678"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

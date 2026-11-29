@@ -1,0 +1,23 @@
+{
+ "texto": "Para la domiciliación: ES91.2100.0418.4502.0005.1332. Si prefieres, la otra cuenta es ES76 2077 0024 0031 0257 5766. Cuota de 49 euros al mes.",
+ "conocidos": [],
+ "nota": "ronda 3 revisor",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": [
+   "ES91.2100.0418.4502.0005.1332",
+   "ES76 2077 0024 0031 0257 5766"
+  ]
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "49 euros"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "texto": "Hola, soy Ignacio Pérez-Llorente, de Talleres Pérez. Vivo en Calle de Alcalá 123, 3º B, Madrid. Mi DNI es 12345678Z por si hace falta para el contrato.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Ignacio Pérez-Llorente"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [
+   "Calle de Alcalá 123, 3º B"
+  ],
+  "IP": [],
+  "DNI": [
+   "12345678Z"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Talleres Pérez"
+  ],
+  "otros": [
+   "Madrid"
+  ]
+ }
+}

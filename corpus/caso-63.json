@@ -1,0 +1,25 @@
+{
+ "texto": "ATT: Dña. Remedios Valverde Cano. DNI 28123456-T. Asunto: alta de dominio. Ver hoja adjunta (importe 120 euros, 5 de enero).",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Remedios Valverde Cano"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "28123456-T"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "120 euros",
+   "5 de enero"
+  ]
+ }
+}

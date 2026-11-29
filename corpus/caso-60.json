@@ -1,0 +1,29 @@
+{
+ "texto": "Hola, me ha pasado su contacto Josep. Soy Aitana, de Estética Aitana (Palma). Número: 971 22 33 44. Calle Sant Miquel 31 es mi local.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Josep",
+   "Aitana"
+  ],
+  "TELEFONO": [
+   "971 22 33 44"
+  ],
+  "CORREO": [],
+  "DIRECCION": [
+   "Calle Sant Miquel 31"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Estética Aitana"
+  ],
+  "otros": [
+   "Palma"
+  ]
+ }
+}

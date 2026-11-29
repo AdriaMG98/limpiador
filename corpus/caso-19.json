@@ -1,0 +1,28 @@
+{
+ "texto": "Reunión con el matrimonio Alonso (Daniel y Pilar) de Hostal Pilar, Cambrils. Quieren web con reservas. Daniel dice que el presupuesto máximo son 2.000 euros.",
+ "conocidos": [],
+ "nota": "Pilar como persona y como negocio: la persona entre paréntesis debe taparse; el negocio se queda",
+ "esperado": {
+  "PERSONA": [
+   "Alonso",
+   "Daniel",
+   "Pilar",
+   "Daniel"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Hostal Pilar"
+  ],
+  "otros": [
+   "Cambrils",
+   "2.000 euros"
+  ]
+ }
+}

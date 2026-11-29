@@ -1,0 +1,25 @@
+{
+ "texto": "Panadería Hermanos García, Taller Mecánico López, Restaurante El Rincón de Pepe y Pizzería Luigi son los cuatro negocios del polígono de Castelldefels que hemos visitado hoy.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Panadería Hermanos García",
+   "Taller Mecánico López",
+   "Restaurante El Rincón de Pepe",
+   "Pizzería Luigi"
+  ],
+  "otros": [
+   "Castelldefels"
+  ]
+ }
+}

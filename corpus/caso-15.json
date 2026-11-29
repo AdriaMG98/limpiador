@@ -1,0 +1,28 @@
+{
+ "texto": "Me llamo Beatriz Navarro y mi negocio, Asesoría Navarro, está en Avenida de la Constitución 45, Valencia. Llamad al 963 11 22 33.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Beatriz Navarro"
+  ],
+  "TELEFONO": [
+   "963 11 22 33"
+  ],
+  "CORREO": [],
+  "DIRECCION": [
+   "Avenida de la Constitución 45"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Asesoría Navarro"
+  ],
+  "otros": [
+   "Valencia"
+  ]
+ }
+}

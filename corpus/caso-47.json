@@ -1,0 +1,25 @@
+{
+ "texto": "Ha llamado el Sr. Hernández de Construcciones Hernández por lo de la web. Que le devuelva la llamada Marc.",
+ "conocidos": [
+  "Hernández Barroso"
+ ],
+ "nota": "El negocio comparte apellido con el conocido: solo se exige tapar la persona",
+ "esperado": {
+  "PERSONA": [
+   "Hernández",
+   "Marc"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Construcciones Hernández"
+  ],
+  "otros": []
+ }
+}

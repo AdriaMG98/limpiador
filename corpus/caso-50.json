@@ -1,0 +1,26 @@
+{
+ "texto": "Reunión con zoe muñoz y su socio gonzalo para ver el logo. Después comida en Sant Feliu.",
+ "conocidos": [
+  "Zoe Muñoz",
+  "Gonzalo Peña"
+ ],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "zoe muñoz",
+   "gonzalo"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Sant Feliu"
+  ]
+ }
+}

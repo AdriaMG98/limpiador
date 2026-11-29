@@ -1,0 +1,24 @@
+{
+ "texto": "Me ha contactado Jean-Pierre Dubois, un cliente francés con un hotel en Cadaqués. Pide presupuesto en inglés. Su número: +33 6 12 34 56 78.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Jean-Pierre Dubois"
+  ],
+  "TELEFONO": [
+   "+33 6 12 34 56 78"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Cadaqués"
+  ]
+ }
+}

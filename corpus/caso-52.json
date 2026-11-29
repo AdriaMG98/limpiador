@@ -1,0 +1,26 @@
+{
+ "texto": "Hola, mi nombre es Gemma Torrent Roca. Llevo una tienda de ropa, Moda Gemma, en Igualada y me gustaría vender online. Mi whatsapp es 633 21 09 87.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Gemma Torrent Roca"
+  ],
+  "TELEFONO": [
+   "633 21 09 87"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Moda Gemma"
+  ],
+  "otros": [
+   "Igualada"
+  ]
+ }
+}

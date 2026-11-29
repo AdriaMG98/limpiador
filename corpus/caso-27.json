@@ -1,0 +1,29 @@
+{
+ "texto": "Gracias por todo, Noemí. Te paso mis datos para la factura: Joaquín Ortega Pons, DNI 77889900-B, c/ Pi i Margall 22, Sitges. IBAN: ES76 2077 0024 0031 0257 5766.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Noemí",
+   "Joaquín Ortega Pons"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [
+   "c/ Pi i Margall 22"
+  ],
+  "IP": [],
+  "DNI": [
+   "77889900-B"
+  ],
+  "IBAN": [
+   "ES76 2077 0024 0031 0257 5766"
+  ]
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Sitges"
+  ]
+ }
+}

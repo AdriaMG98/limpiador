@@ -1,0 +1,26 @@
+{
+ "texto": "Contactar con la señora Pastor, responsable de Papelería Pastor en Burgos. No tiene correo; solo el teléfono fijo 947 20 30 40.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Pastor"
+  ],
+  "TELEFONO": [
+   "947 20 30 40"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Papelería Pastor"
+  ],
+  "otros": [
+   "Burgos"
+  ]
+ }
+}

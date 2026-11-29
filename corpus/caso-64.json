@@ -1,0 +1,24 @@
+{
+ "texto": "Mis datos para el contrato: DNI 12.345.678-Z. Mi socio usa 12 345 678 Z y el otro es el NIE X-1234567-L. Entrego el viernes.",
+ "conocidos": [],
+ "nota": "ronda 3 revisor",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "12.345.678-Z",
+   "12 345 678 Z",
+   "X-1234567-L"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "el viernes"
+  ]
+ }
+}

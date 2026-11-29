@@ -1,0 +1,23 @@
+{
+ "texto": "Entregad el paquete en Calle Gran Vía 28, 5º izquierda, Madrid, y que lo firme alguien. Mi taller de Móstoles queda aparte.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [
+   "Calle Gran Vía 28"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Madrid",
+   "Móstoles"
+  ]
+ }
+}

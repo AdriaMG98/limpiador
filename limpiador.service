@@ -1,0 +1,22 @@
+# Unit de USUARIO (systemctl --user). Instalación: ver README.md.
+# Supone el código en ~/.local/share/limpiador/app y el venv en ~/.local/share/limpiador/venv;
+# si los pusiste en otro sitio, cambia las dos rutas de abajo.
+[Unit]
+Description=Limpiador: seudonimiza texto en español antes de enviarlo a una IA externa
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/limpiador/app
+ExecStart=%h/.local/share/limpiador/venv/bin/python %h/.local/share/limpiador/app/limpiador.py
+Environment=LIMPIADOR_HILOS=3
+# Tras la primera descarga, el modelo se carga de la caché sin red.
+Environment=HF_HUB_OFFLINE=1
+Environment=TOKENIZERS_PARALLELISM=false
+Restart=on-failure
+RestartSec=5
+# El modelo ocupa ~1,7 GB en reposo y ~2,8 GB de pico con un texto de 20.000 caracteres.
+MemoryMax=4G
+
+[Install]
+WantedBy=default.target

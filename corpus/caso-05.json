@@ -1,0 +1,26 @@
+{
+ "texto": "Soy Pol Vidal, del Bar Manolo de Granollers. Quiero que me hagáis la carta digital con QR. Llamadme al 938 70 11 22, mejor por las mañanas.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Pol Vidal"
+  ],
+  "TELEFONO": [
+   "938 70 11 22"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Bar Manolo"
+  ],
+  "otros": [
+   "Granollers"
+  ]
+ }
+}

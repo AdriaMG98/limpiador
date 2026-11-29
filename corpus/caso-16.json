@@ -1,0 +1,27 @@
+{
+ "texto": "Llamada con Roberto Gómez (dueño de Ferretería Gómez, Berga). Le interesa el pack web + Google Business. Presupuesto de 1.200 € + IVA. Volver a llamar el jueves al 938 21 45 67.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Roberto Gómez"
+  ],
+  "TELEFONO": [
+   "938 21 45 67"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Ferretería Gómez"
+  ],
+  "otros": [
+   "Berga",
+   "1.200 €"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "texto": "Error 500 en el panel desde la IP 10.0.0.23. El usuario Iker Zubiría dice que ve la pantalla en blanco. Su cuenta es iker@zubiria-estudio.com.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Iker Zubiría"
+  ],
+  "TELEFONO": [],
+  "CORREO": [
+   "iker@zubiria-estudio.com"
+  ],
+  "DIRECCION": [],
+  "IP": [
+   "10.0.0.23"
+  ],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

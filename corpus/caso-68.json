@@ -1,0 +1,22 @@
+{
+ "texto": "Escríbeme a juan [at] gmail.com o a juan (arroba) gmail punto com. También sirve lluis arroba gmail punto com. Gracias.",
+ "conocidos": [],
+ "nota": "ronda 3 revisor",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [
+   "juan [at] gmail.com",
+   "juan (arroba) gmail punto com",
+   "lluis arroba gmail punto com"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

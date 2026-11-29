@@ -1,0 +1,27 @@
+{
+ "texto": "Nombre: Carmen Rodríguez Gil\nEmpresa: Reformas Rodríguez e Hijos\nTeléfono: 655-443-322\nMensaje: Necesito presupuesto de web con tienda, unos 3.500 euros máximo. Tengo local en Sabadell.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Carmen Rodríguez Gil"
+  ],
+  "TELEFONO": [
+   "655-443-322"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Reformas Rodríguez e Hijos"
+  ],
+  "otros": [
+   "Sabadell",
+   "3.500 euros"
+  ]
+ }
+}

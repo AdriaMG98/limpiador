@@ -1,0 +1,26 @@
+{
+ "texto": "Hola, soy Marta Puig de Fusteria Can Roca, mi móvil 612 34 56 78. Querría una web nueva, la actual no sale en Google. Estamos en Olot.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Marta Puig"
+  ],
+  "TELEFONO": [
+   "612 34 56 78"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Fusteria Can Roca"
+  ],
+  "otros": [
+   "Olot"
+  ]
+ }
+}

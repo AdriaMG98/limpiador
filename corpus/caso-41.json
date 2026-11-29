@@ -1,0 +1,23 @@
+{
+ "texto": "Habló con nosotros Mohamed Amrani, que tiene una carnicería halal en Salt. Dice que su hermano Yassin le llevará los contenidos de la web.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Mohamed Amrani",
+   "Yassin"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Salt"
+  ]
+ }
+}

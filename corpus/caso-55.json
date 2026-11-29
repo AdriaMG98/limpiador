@@ -1,0 +1,28 @@
+{
+ "texto": "Datos de facturación: Hnos. Martí Roca S.C., CIF J12345678, domicilio Calle Sant Antoni 17, 1º 2ª, Ontinyent. Persona de contacto: Vicent Martí, 962 38 00 11.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Vicent Martí"
+  ],
+  "TELEFONO": [
+   "962 38 00 11"
+  ],
+  "CORREO": [],
+  "DIRECCION": [
+   "Calle Sant Antoni 17, 1º 2ª"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Hnos. Martí Roca S.C."
+  ],
+  "otros": [
+   "Ontinyent"
+  ]
+ }
+}

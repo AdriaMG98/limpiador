@@ -1,0 +1,24 @@
+{
+ "texto": "Nota: la clienta Montserrat Bosch no contesta al correo montse.bosch@gmail.com desde el lunes. Probar WhatsApp +34 677 88 99 00.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Montserrat Bosch"
+  ],
+  "TELEFONO": [
+   "+34 677 88 99 00"
+  ],
+  "CORREO": [
+   "montse.bosch@gmail.com"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

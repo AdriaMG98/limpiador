@@ -1,0 +1,26 @@
+{
+ "texto": "Hola soy Sergio de Pastelería Sergi en Tarragona. Me interesa la web. Teléfono: 977.22.33.44",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Sergio"
+  ],
+  "TELEFONO": [
+   "977.22.33.44"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Pastelería Sergi"
+  ],
+  "otros": [
+   "Tarragona"
+  ]
+ }
+}

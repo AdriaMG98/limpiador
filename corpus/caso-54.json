@@ -1,0 +1,28 @@
+{
+ "texto": "Quedamos con Olga Ferrández y su marido Tomás en la cafetería, a las 17:30. Ella lleva la Cafetería Tomás desde 2015 en Tortosa. Presupuesto aprobado: 1.450 €.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Olga Ferrández",
+   "Tomás"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Cafetería Tomás"
+  ],
+  "otros": [
+   "Tortosa",
+   "17:30",
+   "1.450 €",
+   "2015"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "texto": "buenas! soc l'arnau. tinc un taller de bicis a sant joan de les abadesses. el meu numero 972 72 01 02. m'agradaria sortir a google",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "arnau"
+  ],
+  "TELEFONO": [
+   "972 72 01 02"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "sant joan de les abadesses"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "texto": "El señor Gutierrez quiere web para su negocio. Saludos,\nPaqui\nPeluquería Paqui",
+ "conocidos": [],
+ "nota": "ronda 3 revisor",
+ "esperado": {
+  "PERSONA": [
+   "Gutierrez"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Peluquería Paqui"
+  ],
+  "otros": [
+   "quiere web"
+  ]
+ }
+}

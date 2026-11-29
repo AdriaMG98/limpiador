@@ -1,0 +1,24 @@
+{
+ "texto": "hola soy marc ribas de la ferreteria ribas, mi tel 622 33 44 55, estoy en berga. gracias",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "marc ribas"
+  ],
+  "TELEFONO": [
+   "622 33 44 55"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "berga"
+  ]
+ }
+}

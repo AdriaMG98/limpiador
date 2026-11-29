@@ -1,0 +1,23 @@
+{
+ "texto": "Ingresad en la cuenta ES6621000418401234567891 o en ES12 3456 7890 1234 5678 9012 la cantidad de 780 euros.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": [
+   "ES6621000418401234567891",
+   "ES12 3456 7890 1234 5678 9012"
+  ]
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "780 euros"
+  ]
+ }
+}

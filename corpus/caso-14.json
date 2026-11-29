@@ -1,0 +1,24 @@
+{
+ "texto": "Hola, sóc en Jaume Roig, tinc una perruqueria a Girona. El meu mòbil és 611 22 33 44. Voldria una web amb cita prèvia.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Jaume Roig"
+  ],
+  "TELEFONO": [
+   "611 22 33 44"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Girona"
+  ]
+ }
+}

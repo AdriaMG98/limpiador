@@ -1,0 +1,26 @@
+{
+ "texto": "La tienda está en Avinguda Diagonal 450, Barcelona, justo al lado del metro. Reformas Bellvitge hace la obra del local en la Plaza de España 3, L'Hospitalet.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [
+   "Avinguda Diagonal 450",
+   "Plaza de España 3"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Reformas Bellvitge"
+  ],
+  "otros": [
+   "Barcelona",
+   "L'Hospitalet"
+  ]
+ }
+}

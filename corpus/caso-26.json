@@ -1,0 +1,27 @@
+{
+ "texto": "De: Pau Ventura <pau.ventura@ventura-arq.com>\nAsunto: Planos\n\nBuenas, Jordi. Mañana paso por la oficina. Si no estoy, llama a mi socio, Carles Boix, al 600 11 22 33.\n\nPau",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Pau Ventura",
+   "Jordi",
+   "Carles Boix",
+   "Pau"
+  ],
+  "TELEFONO": [
+   "600 11 22 33"
+  ],
+  "CORREO": [
+   "pau.ventura@ventura-arq.com"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

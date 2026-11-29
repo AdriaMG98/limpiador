@@ -1,0 +1,31 @@
+{
+ "texto": "Estimado Sr. Villalba:\n\nLe confirmo la reunión del martes.\n\nAtentamente,\nRocío Fernández\nGerente - Bodegas Fernández\nT: +34 956 12 34 56\nrocio@bodegasfernandez.es\nPolígono Industrial El Palmar, 12\nJerez de la Frontera",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Villalba",
+   "Rocío Fernández"
+  ],
+  "TELEFONO": [
+   "+34 956 12 34 56"
+  ],
+  "CORREO": [
+   "rocio@bodegasfernandez.es"
+  ],
+  "DIRECCION": [
+   "Polígono Industrial El Palmar, 12"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Bodegas Fernández"
+  ],
+  "otros": [
+   "Jerez de la Frontera"
+  ]
+ }
+}

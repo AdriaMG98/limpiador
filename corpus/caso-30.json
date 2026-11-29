@@ -1,0 +1,26 @@
+{
+ "texto": "El cliente de Alicante es extranjero: NIE X1234567L y teléfono +44 20 7946 0958. Otro contacto en Alemania: +49 30 123456 y 0049 151 2345 6789.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [
+   "+44 20 7946 0958",
+   "+49 30 123456",
+   "0049 151 2345 6789"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "X1234567L"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Alicante"
+  ]
+ }
+}

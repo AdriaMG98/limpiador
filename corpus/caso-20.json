@@ -1,0 +1,29 @@
+{
+ "texto": "Seguimiento: Eva Martínez (Academia Eva, Sant Cugat) pide factura a nombre de Eva Martínez Soler, NIF 43210987-K, IBAN ES91 2100 0418 4502 0005 1332.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Eva Martínez",
+   "Eva Martínez Soler"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "43210987-K"
+  ],
+  "IBAN": [
+   "ES91 2100 0418 4502 0005 1332"
+  ]
+ },
+ "conservar": {
+  "negocios": [
+   "Academia Eva"
+  ],
+  "otros": [
+   "Sant Cugat"
+  ]
+ }
+}

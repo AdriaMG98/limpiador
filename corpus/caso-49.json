@@ -1,0 +1,23 @@
+{
+ "texto": "RE: propuesta. Hola JOSE MANUEL, adjunto lo hablado. Un abrazo, Maite.",
+ "conocidos": [
+  "José Manuel Arroyo"
+ ],
+ "nota": "mayúsculas y sin tilde: conocidos",
+ "esperado": {
+  "PERSONA": [
+   "JOSE MANUEL",
+   "Maite"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "texto": "Transferencia a nombre de Sandra Oliva Pérez, IBAN ES21 1465 0100 7220 3087 8942 por 600 euros. Concepto: web mes de diciembre.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Sandra Oliva Pérez"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": [
+   "ES21 1465 0100 7220 3087 8942"
+  ]
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "600 euros",
+   "diciembre"
+  ]
+ }
+}

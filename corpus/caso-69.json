@@ -1,0 +1,23 @@
+{
+ "texto": "Facturar a la sociedad, CIF B12345678 (NIF: B-12345678 en el registro). El administrador firma con su NIF 12345678Z.",
+ "conocidos": [],
+ "nota": "ronda 3 revisor",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "12345678Z"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "CIF B12345678",
+   "NIF: B-12345678"
+  ]
+ }
+}

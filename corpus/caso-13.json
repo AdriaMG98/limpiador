@@ -1,0 +1,28 @@
+{
+ "texto": "Buenos días. Soy Ángeles Muñoz Ruiz-Tagle, administradora de Muñoz Hermanos S.L. Necesito rediseñar la web antes del 15 de marzo. Contacto: angeles.munoz@munozhermanos.es o 91 555 12 12.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Ángeles Muñoz Ruiz-Tagle"
+  ],
+  "TELEFONO": [
+   "91 555 12 12"
+  ],
+  "CORREO": [
+   "angeles.munoz@munozhermanos.es"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Muñoz Hermanos S.L."
+  ],
+  "otros": [
+   "15 de marzo"
+  ]
+ }
+}

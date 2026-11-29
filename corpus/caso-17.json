@@ -1,0 +1,27 @@
+{
+ "texto": "Visita 12/11 a Restaurante Casa Pepe en Lleida. Habla con él: Pepe Torres. No tiene web, usa solo Instagram. Su móvil: 620 10 20 30. Dice que lo piensa.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Pepe Torres"
+  ],
+  "TELEFONO": [
+   "620 10 20 30"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Restaurante Casa Pepe"
+  ],
+  "otros": [
+   "Lleida",
+   "12/11"
+  ]
+ }
+}

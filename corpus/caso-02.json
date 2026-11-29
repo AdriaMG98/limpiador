@@ -1,0 +1,26 @@
+{
+ "texto": "Buenas tardes, me llamo Josep Maria Ferrer i Soler y tengo una gestoría en Reus. Podéis llamarme al 977 12 34 56 o escribir a jmferrer@gestoriaferrer.cat. Gracias.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Josep Maria Ferrer i Soler"
+  ],
+  "TELEFONO": [
+   "977 12 34 56"
+  ],
+  "CORREO": [
+   "jmferrer@gestoriaferrer.cat"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Reus"
+  ]
+ }
+}

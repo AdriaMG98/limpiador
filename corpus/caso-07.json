@@ -1,0 +1,24 @@
+{
+ "texto": "buenas soy jordi serra, tengo una carpinteria en Manresa y me gustaria saber precios. mi movil es 666778899",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "jordi serra"
+  ],
+  "TELEFONO": [
+   "666778899"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Manresa"
+  ]
+ }
+}

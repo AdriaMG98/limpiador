@@ -1,0 +1,32 @@
+{
+ "texto": "Hola Marta,\n\nTe adjunto el presupuesto actualizado. Cualquier duda me dices.\n\nUn saludo,\n\nIván Costa Ribas\nDirector comercial\nDigital Soluciones S.L.\nTel. 931 22 33 44 · Móvil 688 99 11 22\nivan.costa@digitalsoluciones.es\nPasseig de Gràcia 92, 4º, Barcelona",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Marta",
+   "Iván Costa Ribas"
+  ],
+  "TELEFONO": [
+   "931 22 33 44",
+   "688 99 11 22"
+  ],
+  "CORREO": [
+   "ivan.costa@digitalsoluciones.es"
+  ],
+  "DIRECCION": [
+   "Passeig de Gràcia 92, 4º"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Digital Soluciones S.L."
+  ],
+  "otros": [
+   "Barcelona"
+  ]
+ }
+}

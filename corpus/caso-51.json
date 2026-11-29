@@ -1,0 +1,27 @@
+{
+ "texto": "Hablar con Bernat sobre el dominio. Bernat Pla tiene Moda Bernat en Palafrugell.",
+ "conocidos": [
+  "Bernat Pla"
+ ],
+ "nota": "Moda Bernat: el nombre de la tienda lo tapará el matcher de conocidos por token; se acepta como límite conocido de conocidos",
+ "esperado": {
+  "PERSONA": [
+   "Bernat",
+   "Bernat Pla"
+  ],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Moda Bernat"
+  ],
+  "otros": [
+   "Palafrugell"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "texto": "L'Anna Vila i Pujol, de Forn Pujol (Santa Coloma de Farners), vol canviar de pàgina web. Cal trucar-la al 972 84 12 34.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Anna Vila i Pujol"
+  ],
+  "TELEFONO": [
+   "972 84 12 34"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Forn Pujol"
+  ],
+  "otros": [
+   "Santa Coloma de Farners"
+  ]
+ }
+}

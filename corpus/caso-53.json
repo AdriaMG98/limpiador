@@ -1,0 +1,26 @@
+{
+ "texto": "Soy Rubén Calvo, electricista autónomo de Elche. Teléfono 965 44 55 66, correo ruben.calvo@electricidadcalvo.com. Os escribo por lo de la página web.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Rubén Calvo"
+  ],
+  "TELEFONO": [
+   "965 44 55 66"
+  ],
+  "CORREO": [
+   "ruben.calvo@electricidadcalvo.com"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Elche"
+  ]
+ }
+}

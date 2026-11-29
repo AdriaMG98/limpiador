@@ -1,0 +1,23 @@
+{
+ "texto": "Necesito una web para mi restaurante de Lleida. Tenemos 40 mesas, cocina catalana y queremos reservas online. El presupuesto ronda los 1.800 euros y lo querría para el 1 de marzo.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Lleida",
+   "1.800 euros",
+   "1 de marzo",
+   "restaurante"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "texto": "Mi correo antiguo es Anna.Puig_92@Gmail.COM y el nuevo anna@dominio-propio.com.es. DNI 00112233R y también el de mi marido: 99887766-X.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [
+   "Anna.Puig_92@Gmail.COM",
+   "anna@dominio-propio.com.es"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [
+   "00112233R",
+   "99887766-X"
+  ],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": []
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "texto": "Contacto web: Laia Mas Puigdomènech, laia@masmobles.com, 699 88 77 66. Fabricamos muebles a medida en Figueres desde 1987.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Laia Mas Puigdomènech"
+  ],
+  "TELEFONO": [
+   "699 88 77 66"
+  ],
+  "CORREO": [
+   "laia@masmobles.com"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Figueres",
+   "1987"
+  ]
+ }
+}

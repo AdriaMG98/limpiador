@@ -1,0 +1,26 @@
+{
+ "texto": "Factura 2024/118 por 1.234,56 € emitida el 14/02/2025. Pedido nº 98765432 de 12.500 unidades. Sin datos personales aquí. Empresa: Embalajes del Vallès, Rubí.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Embalajes del Vallès"
+  ],
+  "otros": [
+   "1.234,56 €",
+   "14/02/2025",
+   "98765432",
+   "12.500 unidades",
+   "Rubí"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "texto": "saludos, soy maria jose fernandez de la peluqueria maria jose (valladolid). escribidme a mjfernandez@correo.es",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "maria jose fernandez"
+  ],
+  "TELEFONO": [],
+  "CORREO": [
+   "mjfernandez@correo.es"
+  ],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "peluqueria maria jose"
+  ],
+  "otros": [
+   "valladolid"
+  ]
+ }
+}

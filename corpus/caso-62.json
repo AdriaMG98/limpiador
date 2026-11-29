@@ -1,0 +1,26 @@
+{
+ "texto": "Llamó el hijo de la clienta, un tal Albert Fonts, al +34 600 12 12 12, preguntando por la factura de la web de Modas Fonts de Lleida.",
+ "conocidos": [],
+ "nota": "reserva ciega",
+ "esperado": {
+  "PERSONA": [
+   "Albert Fonts"
+  ],
+  "TELEFONO": [
+   "+34 600 12 12 12"
+  ],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Modas Fonts"
+  ],
+  "otros": [
+   "Lleida"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "texto": "Saludos cordiales,\nDra. Elena Sanmartín Ibáñez\nClínica Veterinaria Sanmartín\nCamí Vell 3, 08500 Vic\nwww.clinicasanmartin.es | info@clinicasanmartin.es | 938 86 00 11",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [
+   "Elena Sanmartín Ibáñez"
+  ],
+  "TELEFONO": [
+   "938 86 00 11"
+  ],
+  "CORREO": [
+   "info@clinicasanmartin.es"
+  ],
+  "DIRECCION": [
+   "Camí Vell 3"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [
+   "Clínica Veterinaria Sanmartín"
+  ],
+  "otros": [
+   "Vic"
+  ]
+ }
+}

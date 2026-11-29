@@ -1,0 +1,23 @@
+{
+ "texto": "Mi domicilio es Camino de la Ermita s/n y el del negocio Carretera de Vic 12, Manlleu.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [
+   "Camino de la Ermita s/n",
+   "Carretera de Vic 12"
+  ],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Manlleu"
+  ]
+ }
+}

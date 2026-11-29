@@ -1,0 +1,21 @@
+{
+ "texto": "Quiero saber cuánto cuesta el mantenimiento mensual de una web de una asesoría de Zaragoza con blog y formulario de contacto.",
+ "conocidos": [],
+ "nota": "",
+ "esperado": {
+  "PERSONA": [],
+  "TELEFONO": [],
+  "CORREO": [],
+  "DIRECCION": [],
+  "IP": [],
+  "DNI": [],
+  "IBAN": []
+ },
+ "conservar": {
+  "negocios": [],
+  "otros": [
+   "Zaragoza",
+   "asesoría"
+  ]
+ }
+}
